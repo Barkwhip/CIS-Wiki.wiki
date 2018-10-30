@@ -9,3 +9,6 @@
 1. Policy Brief SOP:
 1. CIS Writing Output SOP:
 1. Regulatory Theory SOP (possibly also Feminist Research Methodology): 
+1. Budget Document SOP:
+1. Fundraising SOP:
+1. 
