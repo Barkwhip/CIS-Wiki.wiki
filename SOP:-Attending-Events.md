@@ -5,7 +5,7 @@
 1. Please also confirm the format for the event (panel discussion, roundtable, presentation etc) with the organiser. 
 1. You can also request a list of the co-panelists or speakers that are invited at the event.
 1. If it is an event outside Bangalore, please verify the travel and stay arrangements with the organisers i.e they are arranging it or if you need to arrange it yourself.
-1. On confirming the invite, please add the event to the callendar.
+1. On confirming the invite, please add the event to the calendar.
 1. Share speaking notes/slides etc. with your supervisor a few days before the event.
 1. You can also mail and discuss topics ahead of the event with your co-panelists.
 1. It is also good to discuss with your supervisor, questions that you could ask co-panelists in this regard.
