@@ -12,7 +12,7 @@
 1. Proposal Writing SOP: Ambika (20th January)
 1. Website Publishing SOP: Gurshabad (1st January)
 1. Internal Security Policy: Gurshabad-Karan (15th January)
-1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (TBA)
+1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (1st January)
 1. Budget Document SOP:
 1. Fundraising SOP:
 1. Televised Debate SOP:
