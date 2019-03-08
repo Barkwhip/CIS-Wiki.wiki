@@ -14,7 +14,7 @@
 1. Website Publishing SOP: Gurshabad (1st January Awaiting Upload)
 1. Internal Security Policy: Gurshabad-Karan (15th January- Complete, not for upload)
 1. Proposal Writing SOP: Karan (Awaiting confirmation)
-1. Fundraising SOP: Ambika (Awaiting Deadline)
+1. Fundraising Tracker: Ambika (Ongoing)
 1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (1st January- Awaiting Comments)
 1. Televised Debate SOP:
 1. Printer Setup SOP:
