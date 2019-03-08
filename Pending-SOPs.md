@@ -16,5 +16,4 @@
 1. Proposal Writing SOP: Karan (Awaiting confirmation)
 1. Fundraising SOP: Ambika (Awaiting Deadline)
 1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (1st January- Awaiting Comments)
-1. Budget Document SOP: 
 1. Televised Debate SOP:
