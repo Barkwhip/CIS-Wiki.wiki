@@ -11,7 +11,7 @@
 1. Accounts SOP: Aayush (23rd December- Awaiting resolution of comments) 
 1. Internship Supervision: Pranav (15 March)
 1. Credit Management SOP: Pranav (15 March)
-1. Website Publishing SOP: Gurshabad (1st January - Awaiting Upload)
+1. Website Publishing SOP: Gurshabad (1st January - Uploaded)
 1. Internal Security Policy: Gurshabad-Karan (15th January- Complete, not for upload)
 1. Proposal Writing SOP: Karan (15 March)
 1. Twitter and Tweetdeck SOP: Karan (15 March)
