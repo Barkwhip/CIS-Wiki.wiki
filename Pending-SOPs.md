@@ -1,5 +1,5 @@
-1. Welcome SOP: Saumyaa (Awaiting Upload)
-1. Exit SOP: Saumyaa (Awaiting Upload)
+1. Welcome SOP: Saumyaa (Uploaded)
+1. Exit SOP: Saumyaa (Uploaded)
 1. Literature Review SOP: Arindrajit (Awaiting Upload)
 1. Policy Brief SOP: Arindrajit (Awaiting Upload)
 1. Reimbursement Tracker Spreadsheet: Arindrajit (Ongoing)
