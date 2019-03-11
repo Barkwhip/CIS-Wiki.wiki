@@ -16,6 +16,6 @@
 1. Proposal Writing SOP: Karan (15 March)
 1. Twitter and Tweetdeck SOP: Karan (15 March)
 1. Fundraising Tracker: Ambika (Ongoing)
-1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (1st January- Awaiting Comments)
+1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (1st January- Uploaded)
 1. Televised Debate SOP:
 1. Printer Setup SOP:
