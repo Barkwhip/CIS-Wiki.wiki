@@ -1,3 +1,5 @@
+**SOP: Exit Process for an Employee**
+
 
 In the event of an employee exiting an organisation, the following process should be ensured by the project head. ** **
 
