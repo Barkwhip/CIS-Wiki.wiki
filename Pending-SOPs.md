@@ -3,7 +3,7 @@
 1. Literature Review SOP: Arindrajit (Uploaded)
 1. Policy Brief SOP: Arindrajit (Uploaded)
 1. Reimbursement Tracker Spreadsheet: Arindrajit (Ongoing)
-1. Advances and Settlements SOP: Arindrajit (Awaiting upload on 11 March)
+1. Advances and Settlements SOP: Arindrajit (Awaiting resolution of comments)
 1. Travel SOP: Shweta/Anubha (Uploaded)
 1. CIS Writing Output SOP: Shweta (Awaiting Final Comments)
 1. Speaking to the Press SOP: Shweta (Uploaded)
