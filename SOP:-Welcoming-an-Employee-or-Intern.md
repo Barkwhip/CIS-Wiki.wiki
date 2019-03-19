@@ -113,13 +113,13 @@ The project head or immediate supervisor will sign the bill for the sweet/ cake 
 
 **Additional protocol for interns**
 
-On the first day of their joining, every intern should be assigned to a full-time employee who will serve as their direct supervisor for the entirety of the internship. That supervisor will make sure that:
+On the first day of their joining, every intern should be assigned to a full-time employee who will serve as their direct supervisor for the entirety of the internship. That supervisor will:
 
+* Provide the intern with a soft copy of the employee handbook and an overview of organisational policies; take an assurance that the intern has read and will abide by the organisational policies
+* Inform the intern of a person to contact (currently Gurshabad) with any questions/concerns if their supervisor is traveling/unavailable
+* Send information about the intern’s supervisor to the person in charge of the Internship Tracker sheet (karan [at] cis-india.org).
+* Send information about internship details (join date, end date) to the relevant Director managing the project under which the intern will be working.
 
-
-*   They give the intern an overview of [organisational policies](https://cis-india.org/about/policies).
-*   Information about the intern's supervisor is sent to the person in charge of the Internship Tracker sheet (karan [at] cis-india.org).
-*   Information about internship details (join date, end date) is sent to the relevant Director managing the project under which the intern will be working.
 
 **Induction Programme**
 
