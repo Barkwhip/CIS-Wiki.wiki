@@ -12,12 +12,12 @@
 1. Credit Management SOP: Pranav (15 March)
 1. Website Publishing SOP: Gurshabad (Uploaded, recorded previous deadline 1st January)
 1. Internal Security Policy: Gurshabad-Karan (Complete, not for upload, recorded previous deadline 15th January)
-1. Proposal Writing SOP: Karan (27 March)
-1. Twitter and Tweetdeck SOP: Karan (15 March - Update)
-1. Password management SOP: Karan (15 March - Update)
-1. Advanced search SOP: Karan (15 March - Update)
+1. Proposal Writing SOP: Karan (Awaiting Comments and Publishing)
+1. Password management SOP: Karan (Awaiting Comments and Publishing)
+1. Advanced search SOP: Karan (Awaiting Comments and Publishing)
 1. Internship Supervision: Karan (27 March)
 1. Fundraising Tracker: Ambika (Ongoing)
 1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (Uploaded - recorded previous deadline 1st January)
 1. Televised Debate SOP:
 1. Printer Setup SOP:
+1. Twitter and Tweetdeck SOP:
