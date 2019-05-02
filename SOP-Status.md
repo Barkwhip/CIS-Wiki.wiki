@@ -29,4 +29,4 @@
 1. Internship Supervision: Karan (27 March)
 1. Fundraising Tracker: Ambika (Ongoing)
 1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (Uploaded - recorded previous deadline 1st January)
-1. Organising/Holding Staff Meeting SOP: Shweta ()
+1. Organising/Holding Staff Meeting SOP: Shweta (Deadline: 9th May)
