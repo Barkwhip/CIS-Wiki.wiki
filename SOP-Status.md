@@ -1,3 +1,15 @@
+## Unclaimed SOPs
+1. Televised Debate SOP:
+1. Printer Setup SOP:
+1. Twitter and Tweetdeck SOP:
+1. Methodology Writing SOP:
+1. Organising/Holding Finance/Admin Meeting SOP:
+1. Budgeting (connected to Proposal writing SOP - see below)
+1. Internal Review of Research Outputs SOP:
+1. Using the CIS Twitter SOP:
+
+
+## Completed/In Progress SOPs
 1. Welcome SOP: Saumyaa (Uploaded)
 1. Exit SOP: Saumyaa (Uploaded)
 1. Literature Review SOP: Arindrajit (Uploaded)
@@ -17,12 +29,4 @@
 1. Internship Supervision: Karan (27 March)
 1. Fundraising Tracker: Ambika (Ongoing)
 1. Regulatory Theory SOP (possibly also Feminist Research Methodology): Akriti (Uploaded - recorded previous deadline 1st January)
-1. Televised Debate SOP:
-1. Printer Setup SOP:
-1. Twitter and Tweetdeck SOP:
-1. Methodology Writing SOP:
-1. Organising/Holding Staff Meeting SOP:
-1. Organising/Holding Finance/Admin Meeting SOP:
-1. Budgeting (connected to Proposal writing SOP - see below)
-1. Internal Review of Research Outputs SOP:
-1. Using the CIS Twitter SOP:
+1. Organising/Holding Staff Meeting SOP: Shweta ()
