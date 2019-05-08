@@ -1,2 +1,2 @@
-Wiki moved to github.com/cis-india/admin-docs
+Wiki moved to https://github.com/cis-india/admin-docs
 
