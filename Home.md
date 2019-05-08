@@ -1,9 +1,2 @@
-Welcome to the CIS wiki!
-Please see the sidebar for CIS's Standard Operating Procedure Guidelines.
+Wiki moved to github.com/cis-india/admin-docs
 
-
-
-
-
-
-Contact: pranav@cis-india.org
